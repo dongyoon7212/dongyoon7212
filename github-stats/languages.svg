@@ -134,40 +134,40 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #f1e05a; 
-  width: 33.757%;
+  width: 33.598%;
 " class="progress-item"></span><span style="
   background-color: #b07219; 
-  width: 26.809%;
+  width: 26.880%;
 " class="progress-item"></span><span style="
   background-color: #3178c6; 
-  width: 14.608%;
+  width: 14.641%;
 " class="progress-item"></span><span style="
   background-color: #3572A5; 
-  width: 9.101%;
+  width: 9.121%;
 " class="progress-item"></span><span style="
   background-color: #e34c26; 
-  width: 6.356%;
+  width: 6.370%;
 " class="progress-item"></span><span style="
   background-color: #e38c00; 
-  width: 4.309%;
+  width: 4.318%;
 " class="progress-item"></span><span style="
   background-color: #A97BFF; 
-  width: 1.772%;
+  width: 1.776%;
 " class="progress-item"></span><span style="
   background-color: #F05138; 
-  width: 1.543%;
+  width: 1.547%;
 " class="progress-item"></span><span style="
   background-color: #DA5B0B; 
-  width: 0.640%;
+  width: 0.641%;
 " class="progress-item"></span><span style="
   background-color: #89e051; 
-  width: 0.375%;
+  width: 0.376%;
 " class="progress-item"></span><span style="
   background-color: #663399; 
-  width: 0.275%;
+  width: 0.276%;
 " class="progress-item"></span><span style="
   background-color: #724b3b; 
-  width: 0.259%;
+  width: 0.260%;
 " class="progress-item"></span><span style="
   background-color: #012456; 
   width: 0.097%;
@@ -176,7 +176,7 @@ div.ellipsis {
   width: 0.042%;
 " class="progress-item"></span><span style="
   background-color: #f34b7d; 
-  width: 0.016%;
+  width: 0.017%;
 " class="progress-item"></span><span style="
   background-color: #DA3434; 
   width: 0.013%;
@@ -224,7 +224,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">JavaScript</span>
-  <span class="percent">33.76%</span>
+  <span class="percent">33.60%</span>
 </li>
 <li style="animation-delay: 300ms;">
   <svg 
@@ -240,7 +240,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Java</span>
-  <span class="percent">26.81%</span>
+  <span class="percent">26.88%</span>
 </li>
 <li style="animation-delay: 450ms;">
   <svg 
@@ -256,7 +256,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">TypeScript</span>
-  <span class="percent">14.61%</span>
+  <span class="percent">14.64%</span>
 </li>
 <li style="animation-delay: 600ms;">
   <svg 
@@ -272,7 +272,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Python</span>
-  <span class="percent">9.10%</span>
+  <span class="percent">9.12%</span>
 </li>
 <li style="animation-delay: 750ms;">
   <svg 
@@ -288,7 +288,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">HTML</span>
-  <span class="percent">6.36%</span>
+  <span class="percent">6.37%</span>
 </li>
 <li style="animation-delay: 900ms;">
   <svg 
@@ -304,7 +304,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">TSQL</span>
-  <span class="percent">4.31%</span>
+  <span class="percent">4.32%</span>
 </li>
 <li style="animation-delay: 1050ms;">
   <svg 
@@ -320,7 +320,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Kotlin</span>
-  <span class="percent">1.77%</span>
+  <span class="percent">1.78%</span>
 </li>
 <li style="animation-delay: 1200ms;">
   <svg 
@@ -336,7 +336,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Swift</span>
-  <span class="percent">1.54%</span>
+  <span class="percent">1.55%</span>
 </li>
 <li style="animation-delay: 1350ms;">
   <svg 
@@ -368,7 +368,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Shell</span>
-  <span class="percent">0.37%</span>
+  <span class="percent">0.38%</span>
 </li>
 <li style="animation-delay: 1650ms;">
   <svg 
